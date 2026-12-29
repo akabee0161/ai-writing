@@ -21,6 +21,7 @@ description: Use when starting a brand-new novel project in this ai-writing repo
    | 主人公（名前と一人称） | `plot.md`・`characters.yaml` |
    | 視点（例: 主人公の一人称、三人称で主人公に寄り添う） | `plot.md` |
    | あらすじと、主人公以外の登場人物 | `plot.md`・`characters.yaml` |
+   | テーマ（この作品で描きたいこと。1〜2 文） | `plot.md` |
    | 章数と、各章の題名・主な出来事・登場人物 | `plot.md`・章ファイル |
 
    利用者が「任せる」と答えた項目は、案を示して了承を得てから使う。決まっていない項目は「（未定）」と書いておき、手順 6 で伝える。
