@@ -38,10 +38,10 @@ description: Use when starting a brand-new novel project in this ai-writing repo
    基本情報（題名・主人公・視点）・あらすじ・テーマ・章構成を書く。章構成は `### 第N章：タイトル` の形式で、**章の数だけ**書く。
 
 5. **章ファイルを章の数だけ作る**
-   `plot.md` の章構成の 1 章につき 1 つ、`chapters/chapter<N>.md` を作る。YAML Front Matter（`chapter`, `characters`）+ 本文（場面・出来事・情景・感情の指示）。`characters` に列挙する名前は `characters.yaml` のキーと**完全一致**させる。
+   `plot.md` の章構成の 1 章につき 1 つ、`chapters/chapter<N>.md` を作る。YAML Front Matter（`chapter`, `characters`）+ 本文（場面・出来事・情景・感情の指示）。`plot.md` を省略したときは、手順 1 で聞いた章数と各章の内容をもとに作る。`characters` に列挙する名前は `characters.yaml` のキーと**完全一致**させる。
 
 6. **過不足を確かめ、利用者に渡す**
-   章構成の章と章ファイルが 1 対 1 で揃っているかを確かめる。作ったファイルの一覧と、「（未定）」のまま残した項目を報告し、生成の前に書き足してもらう。
+   章構成の章（`plot.md` を省略したときは、手順 1 で聞いた章）と章ファイルが 1 対 1 で揃っているかを確かめる。作ったファイルの一覧と、「（未定）」のまま残した項目を報告し、生成の前に書き足してもらう。
 
 7. **草案を生成する**
    「（未定）」が無くなり、利用者が望んだら実行する。
