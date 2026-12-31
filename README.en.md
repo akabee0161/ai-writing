@@ -25,6 +25,7 @@ From that, you get a draft like this (the opening of a chapter it actually gener
 
 - **Sets up a story:** answer a few questions and you get the files for your characters, the overall plot, and each chapter's notes (`/novel-init`)
 - **Writes drafts:** all chapters in one go, or a single chapter (`/novel-write`)
+- **Revises in place:** changes only the parts you ask for and keeps the sentences you like (`--revise`)
 - **Keeps voices apart:** each character can have their own first-person pronoun, verbal habits, and way of speaking
 - **Reports conflicts:** for each chapter, it tells you where your settings contradict each other and what it had to make up
 
@@ -50,9 +51,12 @@ For your own story:
 /novel-init                                        # answer questions to create the files
 /novel-write --project <name>                      # write every chapter
 /novel-write --project <name> --file chapter3.md   # write one chapter
+
+# change only what you ask for and keep the rest of the text
+/novel-write --project <name> --file chapter3.md --revise "shorten the flashback"
 ```
 
-Drafts go to `projects/<name>/output/<date-time>/` and never overwrite earlier ones. Rewriting one chapter does not update the others.
+Drafts go to `projects/<name>/output/<date-time>/` and never overwrite earlier ones. The newest folder always holds the latest draft of every chapter. Changing one chapter does not update the others, but it tells you which ones may no longer fit.
 
 ## How it's built
 
