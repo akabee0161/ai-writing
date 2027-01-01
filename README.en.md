@@ -27,6 +27,7 @@ From that, you get a draft like this (the opening of a chapter it actually gener
 - **Writes drafts:** all chapters in one go, or a single chapter (`/novel-write`)
 - **Revises in place:** changes only the parts you ask for and keeps the sentences you like (`--revise`)
 - **Keeps voices apart:** each character can have their own first-person pronoun, verbal habits, and way of speaking
+- **Checks before writing:** before it writes every chapter, it looks for chapter notes that contradict each other and for reveals whose evidence was never set up
 - **Reports conflicts:** for each chapter, it tells you where your settings contradict each other and what it had to make up
 
 ## Usage
@@ -71,7 +72,7 @@ There is no program code, only instructions for Claude Code (skills) and a sampl
 | Path | Contents |
 |---|---|
 | `.claude/skills/novel-init/` | How to set up a new story |
-| `.claude/skills/novel-write/` | How to write drafts, and the writing rules |
+| `.claude/skills/novel-write/` | How to write drafts, the writing rules, and the check before writing |
 | `projects/novel_A/` | A sample story |
 
 Your own stories and drafts under `projects/` are ignored by Git, so back up anything you want to keep.
